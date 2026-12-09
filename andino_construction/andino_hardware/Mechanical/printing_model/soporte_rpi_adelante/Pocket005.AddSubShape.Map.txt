@@ -1,0 +1,97 @@
+BeginElementMap v1
+27 PostfixCount 16
+Edge
+Face
+Vertex
+;:G;XTR;:Hc6c:7,F
+;FAC;:Hc6c:4,F
+;:G;XTR;:Hc6c:7,E
+;:G0;XTR;:Hc6c:8,F
+;:U;XTR;:Hc6c:7,E
+;:U;XTR;:Hc6c:7,V
+;:U2;XTR;:Hc6c:8,V
+;SKT;:Hc6c,E;WIR;:Hc6c:4,E
+;SKT;:Hc6c,V;D115c;:Hc6c:6,V;WIR;:Hc6c:4,V
+;SKT;:Hc6c,V;WIR;:Hc6c:4,V
+;SKT;:Hc6c,V;D2096;:Hc6c:6,V;WIR;:Hc6c:4,V
+;SKT;:Hc6c,V;D19c6;:Hc6c:6,V;WIR;:Hc6c:4,V
+;SKT;:Hc6c,V;D22bd;:Hc6c:6,V;WIR;:Hc6c:4,V
+
+MapCount 1
+
+ElementMap 1 27 3
+
+Edge
+
+ChildCount 0
+
+NameCount 25
+0
+$#c01.6 0
+$#bc2.6 0
+;g19.b 0
+$#bc8:13.8.bc0 0
+$#fd2:2.6 0
+;g20.b 0
+$#bc8:14.8.bc0 0
+$#bc3.6 0
+;g21.b 0
+$#bc8:15.8.bc0 0
+;g22.b 0
+$#bc8:16.8.bc0 0
+$#fd4:2.6 0
+$#bc6.6 0
+;g41.b 0
+$#bc8:29.8.bc0 0
+$#fd6:1.6 0
+;g38.b 0
+$#bc8:26.8.bc0 0
+$#fd8:2.6 0
+;g39.b 0
+$#bc8:27.8.bc0 0
+;g40.b 0
+$#bc8:28.8.bc0 0
+
+Face
+
+ChildCount 0
+
+NameCount 13
+0
+$#bc0:13.4 0
+$#bc0:14.4 0
+$#bc0:15.4 0
+$#bc0:16.4 0
+$#bc0:13.5 0
+$#bc7:13.7.bc0 0
+$#bc0:29.4 0
+$#bc0:26.4 0
+$#bc0:27.4 0
+$#bc0:28.4 0
+$#bc0:26.5 0
+$#bc7:26.7.bc0 0
+
+Vertex
+
+ChildCount 0
+
+NameCount 17
+0
+;g19v1.d 0
+$#bd9:13.9.bc0.bc8 0
+;g19v2.d 0
+$#bd7.9 0
+;g19v2.e 0
+$#bd9:14.a.bc0.bc8 0
+;g20v2.d 0
+$#bd8.9 0
+;g20v2.f 0
+$#bd9:28.a.bc0.bc8 0
+;g21v2.d 0
+$#bda.9 0
+;g19v1.c 0
+$#bd9:26.a.bc0.bc8 0
+;g21v2.10 0
+$#bd9:27.a.bc0.bc8 0
+
+EndMap

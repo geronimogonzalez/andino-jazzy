@@ -1,0 +1,81 @@
+BeginElementMap v1
+3 PostfixCount 3
+Edge
+Vertex
+;SKT
+
+MapCount 2
+
+ElementMap 1 4 2
+
+Edge
+
+ChildCount 0
+
+NameCount 9
+0
+;g50.3 0
+;g2.3 0
+;g24.3 0
+;g3.3 0
+;g22.3 0
+;g4.3 0
+;g48.3 0
+;g49.3 0
+
+Vertex
+
+ChildCount 0
+
+NameCount 9
+0
+;g49v1.3 ;g50v1.3 0
+;g2v1.3 ;g50v2.3 0
+;g2v2.3 ;g24v1.3 0
+;g24v2.3 ;g3v1.3 0
+;g3v2.3 ;g22v1.3 0
+;g22v2.3 ;g4v1.3 0
+;g4v2.3 ;g48v1.3 0
+;g48v2.3 ;g49v2.3 0
+
+EndMap
+
+ElementMap 2 3 2
+
+Edge
+
+ChildCount 1
+1 0 8 0 1 ;:H,E 0
+
+NameCount 11
+0
+0
+0
+0
+0
+0
+0
+0
+0
+;g17.3 0
+;g52.3 0
+
+Vertex
+
+ChildCount 1
+1 0 8 0 1 ;:H,V 0
+
+NameCount 11
+0
+0
+0
+0
+0
+0
+0
+0
+0
+;g17v1.3 0
+;g52v1.3 0
+
+EndMap

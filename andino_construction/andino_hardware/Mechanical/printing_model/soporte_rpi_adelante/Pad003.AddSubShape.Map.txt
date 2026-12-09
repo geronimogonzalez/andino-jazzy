@@ -1,0 +1,92 @@
+BeginElementMap v1
+32 PostfixCount 11
+Edge
+Face
+Vertex
+;:Hc74,V;:Hc75,V
+;:Hc74,E;:Hc75,E
+;:Hc74,F;:Hc75,F
+;:G;XTR;:Hc75:7,E
+;:G;XTR;:Hc75:7,F
+;:G0;XTR;:Hc75:8,F
+;:U;XTR;:Hc75:7,E
+;:U;XTR;:Hc75:7,V
+
+MapCount 1
+
+ElementMap 1 32 3
+
+Edge
+
+ChildCount 0
+
+NameCount 25
+0
+$#e4b.7 0
+$#e4c:16.7.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc8.bd9.c56.d75 0
+$#da8:16.5.bc0.bc8.bd9.ca7 0
+$#e5a:16.a.bc0.bc8.bd9.ca7.da8.e53 0
+$#e4d:14.7.bc0.bc8.bd9.be0.c72.d89 0
+$#daa:15.5.bc0.bc8.bd9.caa 0
+$#e5b:15.a.bc0.bc8.bd9.caa.daa.e54 0
+$#e4e:14.7.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc8.bd9.c55.d77 0
+$#da8:14.5.bc0.bc8.bd9.ca7 0
+$#e5a:14.a.bc0.bc8.bd9.ca7.da8.e53 0
+$#da0:13.5.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc7.be3.c99 0
+$#e5c:13.a.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc7.be3.c99.da0.e55 0
+$#e4f:29.7.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc8.bd9.c52.d7a 0
+$#e50.7 0
+$#da8:29.5.bc0.bc8.bd9.ca7 0
+$#e5a:29.a.bc0.bc8.bd9.ca7.da8.e53 0
+$#e4d:26.7.bc0.bc8.bd9.be0.c72.d89 0
+$#daa:26.5.bc0.bc8.bd9.caa 0
+$#e5b:26.a.bc0.bc8.bd9.caa.daa.e54 0
+$#e51:27.7.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc8.bd9.c51.d78 0
+$#da8:27.5.bc0.bc8.bd9.ca7 0
+$#e5a:27.a.bc0.bc8.bd9.ca7.da8.e53 0
+$#da3:26.5.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc7.be3.c96 0
+$#e5d:26.a.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc7.be3.c96.da3.e58 0
+
+Face
+
+ChildCount 0
+
+NameCount 13
+0
+$#e53:16.8.bc0.bc8.bd9.ca7.da8 0
+$#e54:15.8.bc0.bc8.bd9.caa.daa 0
+$#e53:14.8.bc0.bc8.bd9.ca7.da8 0
+$#e55:13.8.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc7.be3.c99.da0 0
+$#dcb:13.6.bc0.bc7.be3.cd4 0
+$#e57:13.9.bc0.bc7.be3.cd4.dcb 0
+$#e53:29.8.bc0.bc8.bd9.ca7.da8 0
+$#e54:26.8.bc0.bc8.bd9.caa.daa 0
+$#e53:27.8.bc0.bc8.bd9.ca7.da8 0
+$#e58:26.8.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc7.be3.c96.da3 0
+$#dcb:26.6.bc0.bc7.be3.cd4 0
+$#e57:26.9.bc0.bc7.be3.cd4.dcb 0
+
+Vertex
+
+ChildCount 0
+
+NameCount 17
+0
+$#d88.4 0
+$#f49.b 0
+$#d75:16.4.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc8.bd9.c56 0
+$#e60:16.b.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc8.bd9.c56.d75.e4c 0
+$#d89:14.4.bc0.bc8.bd9.be0.c72 0
+$#e61:14.b.bc0.bc8.bd9.be0.c72.d89.e4d 0
+$#d77:14.4.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc8.bd9.c55 0
+$#e62:14.b.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc8.bd9.c55.d77.e4e 0
+$#d7a:29.4.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc8.bd9.c52 0
+$#e63:29.b.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc8.bd9.c52.d7a.e4f 0
+$#d8a.4 0
+$#e64.b 0
+$#d89:26.4.bc0.bc8.bd9.be0.c72 0
+$#e61:26.b.bc0.bc8.bd9.be0.c72.d89.e4d 0
+$#d78:27.4.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc8.bd9.c51 0
+$#e65:27.b.3.15.65.1d7.1e6.1ee.299.2a4.35f.553.55b.5e3.631.6d1.994.bc0.bc8.bd9.c51.d78.e51 0
+
+EndMap
