@@ -655,6 +655,14 @@ Esto permite conectarse al robot sin conocer previamente su dirección IP.
 
 ## 5. Configuración de la cámara
 
+>  En revision
+
+
+
+
+
+
+
 ### Arquitectura utilizada
 
 La cámara utilizada es una Raspberry Pi IMX219 conectada mediante MIPI/CSI a una Raspberry Pi 5.

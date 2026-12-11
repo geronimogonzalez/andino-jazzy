@@ -14,6 +14,12 @@ In Arduino IDE, go to `tools->Manage Libraries ...` and install:
 
 Verify and Upload `andino_firmware.ino` to your arduino board.
 
+
+
+**referencia a la IMU** enlace al codigo y que no esta contemplada en el firmware
+
+
+
 ### PlatformIO
 1. Install dependencies `sudo apt-get install python3.10-venv`
 2. Install platformio

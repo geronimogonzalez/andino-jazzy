@@ -42,6 +42,8 @@ _Note: For videos go to [Media](#selfie-media) section._
 
 - :compass: [`andino_navigation`](./andino_navigation/): Navigation stack based on `nav2`.
 
+  navegation2 es el stack funcional. 
+
 ## :paperclips: Related projects
 
 Other projects built upon Andino! :rocket:
@@ -64,72 +66,11 @@ Visit [`andino_hardware`](./andino_hardware/) for assembly instructions.
 
 ## :mechanical_arm: Installation
 
-### Platforms
 
-- ROS 2: Jazzy Jalisco
-- OS:
-  - Ubuntu 24.04 Noble Numbat
-  - Ubuntu Server 24.04.1 (WIP) (On real robot (e.g: Raspberry Pi 4B))
 
-### Build from Source
+## enlace a setup rpi
 
-#### Dependencies
 
-1. Install [ROS 2](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html)
-2. Install [colcon](https://colcon.readthedocs.io/en/released/user/installation.html)
-
-#### colcon workspace
-
-(ver andino_setup/Rpi)
-
-Packages here provided are colcon packages. As such a colcon workspace is expected:
-
-1. Create colcon workspace
-
-```
-mkdir -p ~/ws/src
-```
-
-2. Clone this repository in the `src` folder
-
-```
-cd ~/ws/src
-```
-
-```
-git clone https://github.com/Ekumen-OS/andino.git
-```
-
-3. Install dependencies via `rosdep`
-
-```
-cd ~/ws
-```
-
-```
-rosdep install --from-paths src --ignore-src -i -y
-```
-
-4. Build the packages
-
-```
-colcon build
-```
-
-5. Finally, source the built packages
-   If using `bash`:
-
-```
-source install/setup.bash
-```
-
-`Note`: Whether your are installing the packages in your dev machine or in your robot the procedure is the same.
-
-### Install the binaries
-
-The packages have been also released via ROS package manager system for the 'humble' distro. You can check them [here](https://repo.ros2.org/status_page/ros_humble_default.html?q=andino).
-
-These packages can be installed using `apt` (e.g: `sudo apt install ros-humble-andino-description`) or using `rosdep`.
 
 ## :rocket: Usage
 
@@ -163,6 +104,12 @@ For example, by doing `ros2 topic list` the available topics can be displayed:
 
    _Note: Showing just some of them_
 
+## SSH
+
+
+
+sin camara
+
 ### Teleoperation
 
 Launch files for using the keyboard or a joystick for teleoperating the robot are provided.
@@ -176,8 +123,11 @@ This is similarly to just executing `ros2 run teleop_twist_keyboard teleop_twist
 
 #### Joystick
 
+NO
+
 Using a joystick for teleoperating is notably better.
 You need the joystick configured as explained [here](andino_hardware/README.md#Using-joystick-for-teleoperation).
+
 ```
 ros2 launch andino_bringup teleop_joystick.launch.py
 ```
@@ -192,6 +142,12 @@ ros2 launch andino_bringup rviz.launch.py
 
 For starting `rviz2` visualization with a provided configuration.
 
+## navegacion
+
+comando navegacion
+
+
+
 ## :compass: Navigation
 
 The [`andino_navigation`](./andino_navigation/README.md) package provides a navigation stack based on the great [Nav2](https://github.com/ros-planning/navigation2) package.
@@ -199,6 +155,10 @@ The [`andino_navigation`](./andino_navigation/README.md) package provides a navi
 https://github.com/Ekumen-OS/andino/assets/53065142/29951e74-e604-4a6e-80fc-421c0c6d8fee
 
 Follow the [`andino_navigation`'s README](./andino_navigation/README.md) instructions for bringing up the Navigation stack in the real robot or in the simulation.
+
+
+
+
 
 ## :selfie: Media
 
